@@ -1,3 +1,30 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="UTF-8"><title>Banc d&#8217;Essai</title></head>
-<body><script src="assets/site.js" data-project="loisirs/banc-essai/index.html"></script></body></html>
+<html class="sim" lang="fr" data-cat="loisirs" data-hk-skip="map compass pause" data-lod="1">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Banc d’Essai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/theme.css" />
+  <link rel="stylesheet" href="./assets/simulateur.css" />
+  <script src="./assets/loader.js" data-name="Banc d’Essai" data-driving="banc-essai" data-description="Un garage, un moteur en pièces, une clé dynamométrique : monte-le pièce par pièce, puis fais-le tourner au banc." data-controls="# Atelier|Glisser : tourner autour du moteur|Molette : zoom|Clic : poser une pièce|Maintenir le clic : serrer, verser|R : sens de la pièce|A / E : retourner le moteur|C : vues|G : guide|# Banc|Espace : démarreur|Z / S : accélérer, lâcher|Échap : pause"></script>
+  <script src="./assets/driving-base.js"></script>
+  <script src="./assets/site.js" data-project="loisirs/banc-essai/index.html"></script>
+  <script src="./assets/gamepad.js" data-profile="none" data-cam="0"></script>
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+  { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.186.1/examples/jsm/" } }
+  </script>
+  <script type="module">import { patch } from './assets/perf.js'; import * as T from 'three'; patch(T);</script>
+</head>
+<body>
+  <canvas id="gl" tabindex="0" aria-label="Banc d’Essai, montage de moteurs en 3D"></canvas>
+  <div id="hud" hidden></div>
+  <div id="screen"></div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
