@@ -168,3 +168,6 @@ html #game-loader .gl-bar { height: 6px; background: rgba(236, 229, 211, .15); b
 }
 @media (max-width: 760px) { .etabli header { grid-template-columns: 1fr; } .etabli .side { grid-column: 1; grid-row: auto; align-items: flex-start; } }
 @media (prefers-reduced-motion: reduce) { .stamp.hit { animation: none; } #toast { transition: none; } }
+
+/* ---------- 2026-12-11 : sombre, calme, élégant ---------- */
+:root{--acc:#c98a5c}

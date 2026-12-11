@@ -60,7 +60,7 @@ export class UI {
 
   /* ---------- écrans ---------- */
   title() {
-    this.show(`<div class="plate"><p class="kicker">Atelier n° 3 · moteurs à monter</p><h1>Banc d’Essai</h1>
+    this.show(`<div class="plate"><p class="kicker">Atelier n° 3 · moteurs à monter</p><h1><small class="genre" style="display:block;font-size:max(14px,.32em);letter-spacing:.04em;line-height:1.6">Montage de moteurs</small>Banc d’Essai</h1>
       <p class="lede">Un moteur en pièces sur le chariot, une clé dynamométrique, un banc. Monte-le pièce par pièce, serre au bon couple, puis fais-le tourner.</p>
       <div class="actions"><button class="btn main" data-do="play">Jouer</button><button class="btn" data-do="settings">Réglages</button><button class="btn" data-do="keys">Commandes</button></div>
       <p class="foot">Atelier : <b>${money(save.money)}</b> · moteurs validés : <b>${save.done.length} / ${ROSTER.length}</b></p></div>`, 'title');

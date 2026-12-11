@@ -1,10 +1,10 @@
-# Banc d'Essai
+# Montage de moteurs – Banc d’Essai
 
 Jeu web 3D (2026-12-08). Dans un garage calme, on monte un moteur pièce par pièce sur un pied rotatif. On serre à la clé dynamométrique, on fait le plein d'huile et de liquide, puis on passe le moteur au banc : démarrage, mesure pleine charge, courbe de couple et de puissance, verdict. Un moteur validé rapporte une prime et ouvre le suivant.
 
 Six moteurs jouables, débloqués l'un après l'autre : 3 cylindres 1,0 L, 4 cylindres 2,0 L, 6 cylindres en ligne 3,0 L, V8 5,0 L, V12 6,5 L à 60°, W16 8,0 L quadriturbo (`src/engines/<id>.js`). Un moteur de plus s'ajoute par un simple fichier de données (voir « Format des données d'un moteur »).
 
-Ouvrir avec le serveur du site : `npx --yes http-server . -p 5180 -c-1` depuis `web\`, puis http://localhost:5180/loisirs/banc-essai/.
+Ouvrir avec le serveur du site : `npx --yes http-server . -p 5180 -c-1` depuis `web\`, puis http://localhost:5180/loisirs/montage-moteurs-banc-essai/.
 
 ## Contenu
 
@@ -221,3 +221,7 @@ Une vis laissée à l’approche, ou relâchée avant le couple, reste « non se
 2. Clé dynamométrique : recliquer et maintenir, elle s’arrête seule au couple.
 
 Une vis laissée à l’approche, ou relâchée avant le couple, reste « non serrée » et devient un défaut au banc.
+
+
+## Interface (2026-12-11)
+Thème sombre et calme (bloc daté à la fin de la feuille de style).
