@@ -47,6 +47,7 @@ class Game {
     document.addEventListener('visibilitychange', () => { if (document.hidden && (this.mode === 'atelier' || this.mode === 'banc')) this.pause(); });
     this.bindPointer(); this.bindKeys();
     this.cam.position.set(2.2, 1.7, 2.6); this.controls.target.set(0, 1, 0);
+    window.__pauseOpen = () => this.paused;
     window.__menuOpen = () => this.paused || ['titre', 'etabli', 'resultat'].includes(this.mode);
     this.ui.title(); this.last = performance.now(); requestAnimationFrame((n) => this.loop(n));
     window.__be = this; // état du jeu pour les tests en console
